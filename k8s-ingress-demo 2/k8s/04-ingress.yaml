@@ -41,7 +41,6 @@ spec:
   rules:
     # ── Routing Rule: all traffic to bookstore.local ───────
     # For local testing: add "$(minikube ip)  bookstore.local" to /etc/hosts
-    - host: bookstore.local
 
       http:
         paths:
