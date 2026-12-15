@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: bookstore-frontend:latest   # Replace with your registry image
+          image: naveen402/frontend:latest   # Replace with your registry image
           imagePullPolicy: IfNotPresent      # Use local image (good for minikube demos)
           ports:
             - containerPort: 3000
