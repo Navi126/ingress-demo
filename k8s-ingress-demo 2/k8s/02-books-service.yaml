@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
         - name: books-service
-          image: bookstore-books-service:latest   # Replace with your registry image
+          image: naveen402/books-service:latest   # Replace with your registry image
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3001
