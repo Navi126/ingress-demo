@@ -39,10 +39,11 @@ spec:
   ingressClassName: nginx
 
   rules:
+  
     # ── Routing Rule: all traffic to bookstore.local ───────
     # For local testing: add "$(minikube ip)  bookstore.local" to /etc/hosts
 
-      http:
+    - http:
         paths:
 
           # ── Path 1: Books API ──────────────────────────────
